@@ -3,7 +3,7 @@ cask "commitizen" do
   name "commitizen"
   desc "The commitizen command line utility, without nodejs. Forked from commitizen-go, fixes some issues of commitizen-go and supports more new features."
   homepage "https://github.com/shipengqi/commitizen"
-  version "2.3.4"
+  version "2.3.5"
 
   livecheck do
     skip "Auto-generated on release."
@@ -13,23 +13,23 @@ cask "commitizen" do
 
   on_macos do
     on_intel do
-      url "https://github.com/shipengqi/commitizen/releases/download/v#{version}/commitizen-v#{version}-darwin-arm64.tar.gz"
-      sha256 "81ad24a6c19d5356966dd7566cfd72f8d0dc847121db7ee564b42e15e37a3b17"
+      url "https://github.com/shipengqi/commitizen/releases/download/v#{version}/commitizen-v#{version}-darwin-amd64.tar.gz"
+      sha256 "702671e0b2ad6bf29acc8709596456c0657d5f6a8c2e264d8317be1f3694a96a"
     end
     on_arm do
       url "https://github.com/shipengqi/commitizen/releases/download/v#{version}/commitizen-v#{version}-darwin-arm64.tar.gz"
-      sha256 "261b17a0002881279ebcd7cecf641e8a58adfed8f2e16305679e148786d03c0d"
+      sha256 "d1476eda21bc94f9257f5bcc2479bfae77a350d3b242a8cb9b8e08a9eb6a2966"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/shipengqi/commitizen/releases/download/v#{version}/commitizen-v#{version}-darwin-arm64.tar.gz"
-      sha256 "9b59cd00c0a39abc24b7a9614862e1024820a9c6117f2a5933ff2d5580e750a1"
+      url "https://github.com/shipengqi/commitizen/releases/download/v#{version}/commitizen-v#{version}-linux-amd64.tar.gz"
+      sha256 "1a988757d5c092e19a0224dd3af28af11434420acfa1870ba6df3141b62276ac"
     end
     on_arm do
-      url "https://github.com/shipengqi/commitizen/releases/download/v#{version}/commitizen-v#{version}-darwin-arm64.tar.gz"
-      sha256 "2943827d285e7ed044b384828599bfa10e02ff2cd361b54fec412c078c9989c3"
+      url "https://github.com/shipengqi/commitizen/releases/download/v#{version}/commitizen-v#{version}-linux-arm64.tar.gz"
+      sha256 "213a38e7395861c132b57925bfa95000220b7a18a53a4275da1caa99f72b07e6"
     end
   end
 
